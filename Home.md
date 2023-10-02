@@ -31,10 +31,10 @@ Lets start with what the EU understands about is and why
 
 Down the rabbit whole:
 1. 2019 [public announcement](https://ow2con19.sched.com/event/NztK/web-40-objects-in-the-browser-finally-here-now?iframe=no&w=100%25&sidebar=yes&bg=no) in Paris OW2 European largest and oldest Open Source Community
-  * [Video of the event](https://youtu.be/udIrI5atMLY?si=0baxkxSNWeKWbNuO)
+   * [Video of the event](https://youtu.be/udIrI5atMLY?si=0baxkxSNWeKWbNuO)
 1. 2001 Etoys
-  * https://dev.wo-da.de/RAW/videos/UCP/UCP.mp4
-    1. 1969 smalltalk
+   * https://dev.wo-da.de/RAW/videos/UCP/UCP.mp4
+     1. 1969 smalltalk
 
 # The actual paradigm shifts
 
