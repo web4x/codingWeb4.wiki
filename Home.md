@@ -31,15 +31,21 @@ Lets start with what the EU understands about is and why
 
 Down the rabbit whole:
 * 2019 [public announcement](https://ow2con19.sched.com/event/NztK/web-40-objects-in-the-browser-finally-here-now?iframe=no&w=100%25&sidebar=yes&bg=no) in Paris OW2 European largest and oldest Open Source Community
+
 ** [Video of the event](https://youtu.be/udIrI5atMLY?si=0baxkxSNWeKWbNuO)
+
 * 2001 Etoys
+
 ** https://dev.wo-da.de/RAW/videos/UCP/UCP.mp4
+
 *** 1969 smalltalk
 
 # The actual paradigm shifts
 
 * Object orientation (1969 first time ever, 2019 in the Web)
+
 ** Digital Twins (2001 first time ever)
+
 **** Self Sovereign Digital Identities (2024 first time ever)
 
 
