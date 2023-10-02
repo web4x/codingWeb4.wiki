@@ -34,12 +34,12 @@ Down the rabbit whole:
   ** [Video of the event](https://youtu.be/udIrI5atMLY?si=0baxkxSNWeKWbNuO)
 * 2001 Etoys
   ** https://dev.wo-da.de/RAW/videos/UCP/UCP.mp4
-    *** 1969 smalltalk
+     *** 1969 smalltalk
 
 # The actual paradigm shifts
 
 * Object orientation (1969 first time ever, 2019 in the Web)
   ** Digital Twins (2001 first time ever)
-    *** Self Sovereign Digital Identities (2024 first time ever)
+     *** Self Sovereign Digital Identities (2024 first time ever)
 
 
