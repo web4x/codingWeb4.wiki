@@ -13,5 +13,8 @@ Lets start with what the EU understands about is and why
 ## Action plan
 [Action plan](https://www.taylorwessing.com/en/insights-and-events/insights/2023/09/the-eus-strategy-to-lead-on-web-4) published by a law firm in the scene.
 
+## Examples 
+
+[Here](https://test.wo-da.de/EAMD.ucp/NEOM/delivery/update/Neom%20updated%20video%20-%20final%20cut.hd.mp4) is what the EU is talking about from our most recent project.
 
 
