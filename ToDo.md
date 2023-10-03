@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/41915571/open-link-in-new-tab-with-github-markdown-using-target-blank
