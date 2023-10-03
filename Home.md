@@ -54,10 +54,10 @@ Down the rabbit whole:
    * 1999 Internet of Things - Kevin Ashton
 1. The Web
    * Web [4.0](https://github.com/web4x/codingWeb4/wiki/Why4)
-     ** [The actual paradigm shifts](https://github.com/web4x/codingWeb4/wiki#the-actual-paradigm-shifts)
+     1. [The actual paradigm shifts](https://github.com/web4x/codingWeb4/wiki#the-actual-paradigm-shifts)
    * Web 3.0
-     ** Term Hijacked by "Satoshi Nakamoto" with the invention of Security 3.0 on blockchain and BitCoin
-     ** Semantic Web - Never really took of but see also [here](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en)
+     1. Term Hijacked by "Satoshi Nakamoto" with the invention of Security 3.0 on blockchain and BitCoin
+     1. Semantic Web - Never really took of but see also [here](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en)
    * Web 2.0 - Paradigm Shift: User generated Content with dynamic Web Apps
    * 1989 Sir Timothy John Berners-Lee implemented the first successful communication between a Hypertext Transfer Protocol (HTTP) client and [server](https://en.wikipedia.org/wiki/Server_(computing))
 1. The Internet
