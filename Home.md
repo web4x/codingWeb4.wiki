@@ -13,9 +13,11 @@ Lets start with what the EU understands about is and why
 ## Action plan
 [Action plan](https://www.taylorwessing.com/en/insights-and-events/insights/2023/09/the-eus-strategy-to-lead-on-web-4) published by a law firm in the scene.
 
-## Examples 
+## Example Videos
 
-[Here](https://test.wo-da.de/EAMD.ucp/NEOM/delivery/update/Neom%20updated%20video%20-%20final%20cut.hd.mp4) is what the EU is talking about from our most recent project.
+* [Here](https://test.wo-da.de/EAMD.ucp/NEOM/delivery/update/Neom%20updated%20video%20-%20final%20cut.hd.mp4) is what the EU is talking about from our most recent project.
+* [Web 4.x introduction in 2019 in Paris OW2](https://youtu.be/udIrI5atMLY?si=0baxkxSNWeKWbNuO)
+* [The marketing explainer 2020](https://youtu.be/0ijU9DLcCw0)
 
 ### What was the vision behind this
 
@@ -35,6 +37,8 @@ Down the rabbit whole:
 1. 2001 Etoys
    * https://dev.wo-da.de/RAW/videos/UCP/UCP.mp4
      1. 1969 smalltalk
+
+# 
 
 # The actual paradigm shifts
 
