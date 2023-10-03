@@ -41,20 +41,33 @@ Down the rabbit whole:
 
 ### Where did it evolve
 
+
 1. Industry 4.0
-   1. 2016 Klaus Schwab adopts it at WEF
-   1. 2010 Official BMWi whitepaper headed by Deutsche Post CIO Johannes Helbig
+   * 2016 Klaus Schwab adopts it at WEF
+   * 2010 Official BMWi whitepaper headed by Deutsche Post CIO Johannes Helbig
 1. Internet of Services 
-   1. 2007 - Project Theseus
-   1. 2005 - "If we want to build an **Internet of Things** we have to build and **Internet of Services** first" Marcel Donges
+   * 2007 - Project Theseus
+   * 2005 - "If we want to build an **Internet of Things** we have to build and **Internet of Services** first" Marcel Donges
 1. Internet of Things 
-   1. 2003 Royal Mail London Postal Distribution Center
+   * 2003 Royal Mail London Postal Distribution Center
       1. Invention of the Digital Twin concept
-   1. 1999 Internet of Things - Kevin Ashton
+   * 1999 Internet of Things - Kevin Ashton
+1. The Web
+   * Web [4.0](https://github.com/web4x/codingWeb4/wiki/Why4)
+     ** [The actual paradigm shifts](https://github.com/web4x/codingWeb4/wiki#the-actual-paradigm-shifts)
+   * Web 3.0
+     ** Term Hijacked by "Satoshi Nakamoto" with the invention of Security 3.0 on blockchain and BitCoin
+     ** Semantic Web - Never really took of but see also [here](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en)
+   * Web 2.0 - Paradigm Shift: User generated Content with dynamic Web Apps
+   * 1989 Sir Timothy John Berners-Lee implemented the first successful communication between a Hypertext Transfer Protocol (HTTP) client and [server](https://en.wikipedia.org/wiki/Server_(computing))
+1. The Internet
+   * 2007 [Kevin Kelly - The next 5000 days of the web](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en)
+   * 1969 ARPANET Historical Switch on date 29th October between the University of California, Los Angeles (UCLA) and SRI International (SRI)
  
 ### Why 4.0
 
-This is a little longer story worth of its own page: [From Kondratiev to CMM Semantic Versioning](https://github.com/web4x/codingWeb4/wiki/Why4)
+This is a little longer story worth of its own page: 
+[From Kondratiev to CMM Semantic Versioning](https://github.com/web4x/codingWeb4/wiki/Why4)
 
 # The actual paradigm shifts
 
