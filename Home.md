@@ -44,8 +44,8 @@ Down the rabbit whole:
 (higher numbers are older...)
 
 1. Industry 4.0
-   * 2016 Klaus Schwab adopts it at WEF
-   * 2010 Official BMWi whitepaper headed by Deutsche Post CIO Johannes Helbig
+   * 2016 Klaus Schwab adopts it at WEF: [Wikipedia](https://en.wikipedia.org/wiki/Industrie_4.0)
+   * 2010 Official BMWi whitepaper headed by Deutsche Post CIO Johannes Helbig: [Wikipedia](https://de.wikipedia.org/wiki/Industrie_4.0)
 1. Internet of Services 
    * 2007 - Project Theseus
    * 2005 - "If we want to build an **Internet of Things** we have to build and **Internet of Services** first" Marcel Donges
