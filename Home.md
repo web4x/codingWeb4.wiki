@@ -72,7 +72,7 @@ This is a little longer story worth of its own page:
 
 # The actual paradigm shifts
 
-1. Object orientation vs [Functional world view](https://www.youtube.com/watch?v=TkwXa7Cvfr8) (1969 first time ever, 2019 in the Web)
+1. [Object orientation](https://dev.wo-da.de/RAW/videos/UCP/UCP.mp4) vs [Functional world view](https://www.youtube.com/watch?v=TkwXa7Cvfr8) (1969 first time ever, 2019 in the Web)
    * Digital Twins (2001 first time ever)
      1. Self Sovereign Digital Identities (2024 first time ever)
 
