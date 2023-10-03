@@ -41,6 +41,7 @@ Down the rabbit whole:
 
 ### Where did it evolve
 
+(higher numbers are older...)
 
 1. Industry 4.0
    * 2016 Klaus Schwab adopts it at WEF
