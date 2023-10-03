@@ -60,7 +60,7 @@ Down the rabbit whole:
      1. Term hijacked by "Satoshi Nakamoto" with the invention of [Security 3.0](alice-bob-and-charly) on blockchain and BitCoin
      1. Semantic Web - Never really took of but see also [here](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en)
    * Web 2.0 - Paradigm Shift: User generated Content with dynamic Web Apps
-   * 1989 Sir Timothy John Berners-Lee implemented the first successful communication between a Hypertext Transfer Protocol (HTTP) client and [server](https://en.wikipedia.org/wiki/Server_(computing))
+   * 1989 [Sir Timothy John Berners-Lee](https://en.wikipedia.org/wiki/Tim_Berners-Lee) implemented the first successful communication between a Hypertext Transfer Protocol (HTTP) client and [server](https://en.wikipedia.org/wiki/Server_(computing))
 1. The Internet
    * 2007 [Kevin Kelly - The next 5000 days of the web](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en)
    * 1969-1990 ARPANET Historical Switch on date 29th October between the University of California, Los Angeles (UCLA) and SRI International (SRI)
