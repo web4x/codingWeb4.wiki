@@ -1,5 +1,3 @@
-# Why 4.0 
-
 The version numbers go back to the idea of Konratijev cycles. Since a lot of people do not know this, it is not consistently used in most of publications. Thus the explanations  for what is Industry 1.0, 2.0,…4.0 and Web 1.0,…4.0 vary massively. If done right its easy to tell what exactly it is.
  
 Each Major version shift is determined by a groundbreaking invention that disrupted the previous way to do things.
