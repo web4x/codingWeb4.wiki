@@ -38,11 +38,27 @@ Down the rabbit whole:
    * https://dev.wo-da.de/RAW/videos/UCP/UCP.mp4
      1. 1969 smalltalk
 
-# 
+
+### Where did it evolve
+
+1. Industry 4.0
+   1. 2016 Klaus Schwab adopts it at WEF
+   1. 2010 Official BMWi whitepaper headed by Deutsche Post CIO Johannes Helbig
+1. Internet of Services 
+   1. 2007 - Project Theseus
+   1. 2005 - "If we want to build an **Internet of Things** we have to build and **Internet of Services** first" Marcel Donges
+1. Internet of Things 
+   1. 2003 Royal Mail London Postal Distribution Center
+      1. Invention of the Digital Twin concept
+   1. 1999 Internet of Things - Kevin Ashton
+ 
+### Why 4.0
+
+This is a little longer story worth of its own page: [From Kondratiev to CMM Semantic Versioning](https://github.com/web4x/codingWeb4/wiki/Why4)
 
 # The actual paradigm shifts
 
-1. Object orientation (1969 first time ever, 2019 in the Web)
+1. Object orientation vs [Functional world view](https://www.youtube.com/watch?v=TkwXa7Cvfr8) (1969 first time ever, 2019 in the Web)
    * Digital Twins (2001 first time ever)
      1. Self Sovereign Digital Identities (2024 first time ever)
 
