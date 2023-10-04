@@ -8,7 +8,7 @@ While it is not changed WHAT is done, the invention changes HOW it us done.
 ## E.g. Industrial Car Manufacturing 
  
 ### Industry 1.0
-from manual to usage of an assembly line 
+from manual craftsmanship to steam powered mechanics and first usages of assembly lines 
  
 ### Industry 2.0: Electrification 
 from a mechanical steam powered to
