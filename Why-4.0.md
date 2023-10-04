@@ -2,7 +2,7 @@ The version numbers go back to the idea of Konratijev cycles. Since a lot of peo
  
 Each Major version shift is determined by a groundbreaking invention that disrupted the previous way to do things.
 Thats what is also called a paradigm shift.
-While it is not changed WHAT is done, the invention changes HOW it us done.
+While it is not changed WHAT is done, the invention changes HOW it is done.
  
  
 ## E.g. Industrial Car Manufacturing 
