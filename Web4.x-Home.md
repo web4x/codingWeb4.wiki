@@ -69,7 +69,46 @@ This is a little longer story worth of its own page:
 # The actual paradigm shifts
 
 1. [Object orientation](https://dev.wo-da.de/RAW/videos/UCP/UCP.mp4) vs [Functional world view](https://www.youtube.com/watch?v=TkwXa7Cvfr8) (1969 first time ever, 2019 in the Web)
-   * Digital Twins (2001 first time ever)
-     1. Self Sovereign Digital Identities (2024 first time ever)
+   * Visual Component Development (and non-visiual similar to smallTalk, Delphi, JavaBeans)
+1. Digital Twins (2001 first time ever)
+   * at Royal Mail Postal Distribution Center London
+1. Self Sovereign Digital Identities (2024 first time ever)
+   * [dal-identity.com](https://dal-identity.com)
+1. UCP Components
+   * Components as originally defined with clear lifecycle and the ability to load and restore state across runtimes.
+   * MVC based DefaultComponent Just In Time Generation from JSON Particles
+   * WebComponents
+     1. simulations for older Browsers as WebBeans
+     2. WebBean WebComponent integration
+   * JSON Particles and Waves for reactive programming
+   * The Successionpropagraph based on JSON Particle and Wave functions to eliminate copies
+   * CORBA IOR (Internet Object Reference) style linked WebObjects
+   * abandoning all separation of data and logic
+   * radical separation of concerns
+1. EAMD.ucp Repository for programming language independent organisation of the Internet of Services
+1. Thinglish - a set of programming language extensions to enable runtime type-save reflective versioned component programming which we simply call Things
+1. ONCE kernel that acts as distributed runtime and dynamic component loader
+   * OSGi but simple
+   * CORBA ORB but cutting edge 
+1. WODA a Web 4.0 everything app
+   * Write ONCE, Deploy Anywhere
+   * device agnostic
+   * responsive
+   * assembled from Web 4 UCP components
+     1. What
+     1. Overview
+     1. Details
+     1. Actions
+   * Sandbox
+   * IDE
+   * Template App
+1. Not reinventing the wheels but
+   * maximal minimalisation of required concepts (like RISC)
+   * radical CMM 4 enforcement
+   
+   
+   
+
+    
 
 
