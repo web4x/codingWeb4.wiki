@@ -1,6 +1,4 @@
-# Web 4.x
-
-## What is it:
+# What is it:
 
 Lets start with what the EU understands about is and why 
   it wants to „not only catch up in digitalisation“ 
