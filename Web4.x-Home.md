@@ -70,6 +70,14 @@ This is a little longer story worth of its own page:
 
 # The actual paradigm shifts
 
+1. Starting point of the Sustainability Revolution
+   1. Manufacturing Age -> Industrial Revolution
+   1. Industrial Age -> Digital Revolution
+   1. Digital Age -> Sustainability Revolution
+1. Dezentral Ownership
+   * Who owns the Internet?
+   * Who owns the Web 1.0 ... 2.0 ... [3.0](https://webfour.io/#/) ... WE REALIZED THAT THE WEB 3.0 IS UNFORTUNATELY A CENTRALIZED ENTITY WITH A DIFFERENT LABEL.
+   * [You are the Web](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en)
 1. [Object orientation](https://dev.wo-da.de/RAW/videos/UCP/UCP.mp4) vs [Functional world view](https://www.youtube.com/watch?v=TkwXa7Cvfr8) (1969 first time ever, 2019 in the Web)
    * Visual Component Development (and non-visiual similar to smallTalk, Delphi, JavaBeans)
 1. Digital Twins (2001 first time ever)
@@ -106,8 +114,8 @@ This is a little longer story worth of its own page:
    * Template App
 1. Not reinventing the wheels but
    * maximal minimalisation of required concepts (like RISC)
-   * radical CMM 4 enforcement
-   
+   * radical CMM 4 [enforcement](https://github.com/web4x/codingWeb4/wiki/Why-4.0#web-40-is-the-consequent-application-of-cmm-4-methods)
+ 
    
    
 
