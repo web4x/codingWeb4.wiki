@@ -62,7 +62,7 @@ But what can be learned during the research of „for example winning Formula 1 
 The key learning of CMM is that each increase of CMM level requires you to change the paradigm. You do the same capability (WHAT) but you change the  HOW you do it to outperform the competition. By changing the HOW to a different level, you execute a paradigm shift, a system change, a game change, a disruptive innovation which are all exchable terms.
 Effective Economics is deeply rooted in these fundamental principles that are completely underdeveloped in current curricula. They stem from system and design thinking which is seen mainly as a different discipline or capability.
 
-To summarize what we just learned:
+## To summarize what we just learned:
 * Pareto Principle
 * Paradigm shift
 * Capability Maturity
@@ -83,5 +83,6 @@ Ironically the capability of creating software today is still more a manufacturi
 Humanity lost the big picture and hopes it can create an AI that will help it to gain it back.
 So rare people on the planet had the graceful gift to live at the exact right times and places to retain the overall big picture and even transform it into a finite science of IT and Economics. But obviously the adoption of THE LAST ARCHITECTURE into the educational inheritance has completely failed up to now. That’s where Web 4.0 comes in as a reference implementation of THE LAST ARCHITECTURE.
 
-Web 4.0 is the consequent application of CMM 4 methods to achieve a CMM 4 world wide web that enables sustainable resilient change to save the existence of humanity from their potential to extinct themselves.
+# Web 4.0 is the consequent application of CMM 4 methods 
+to achieve a CMM 4 world wide web that enables sustainable resilient change to save the existence of humanity from their potential to extinct themselves.
 
