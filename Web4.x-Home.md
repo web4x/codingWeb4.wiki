@@ -66,7 +66,7 @@ Down the rabbit whole:
 ### Why 4.0
 
 This is a little longer story worth of its own page: 
-[From Kondratiev to CMM Semantic Versioning](https://github.com/web4x/codingWeb4/wiki/Why4)
+[From Kondratiev to CMM Semantic Versioning](https://github.com/web4x/codingWeb4/wiki/Why-4.0)
 
 # The actual paradigm shifts
 
