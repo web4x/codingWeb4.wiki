@@ -4,8 +4,8 @@ Each Major version shift is determined by a groundbreaking invention that disrup
 Thats what is also called a paradigm shift.
 While it is not changed WHAT is done, the invention changes HOW it us done.
  
-E.g. 
-## Industrial Car Manufacturing 
+ 
+## E.g. Industrial Car Manufacturing 
  
 ### Industry 1.0
 from manual to usage of an assembly line 
