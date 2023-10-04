@@ -52,7 +52,7 @@ Down the rabbit whole:
       1. Invention of the Digital Twin concept
    * 1999 Internet of Things - Kevin Ashton
 1. The Web
-   * Web [4.0](https://github.com/web4x/codingWeb4/wiki/Why4)
+   * Web [4.0](https://github.com/web4x/codingWeb4/wiki/Why-4.0)
      1. [The actual paradigm shifts](https://github.com/web4x/codingWeb4/wiki#the-actual-paradigm-shifts)
    * Web 3.0
      1. Term hijacked by "Satoshi Nakamoto" with the invention of [Security 3.0](alice-bob-and-charly) on blockchain and BitCoin
