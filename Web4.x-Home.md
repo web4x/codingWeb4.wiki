@@ -28,8 +28,14 @@ Please open the **links** in **new tab**...makes it easier for you. GitHub Wiki 
 ## Where did it start
 
 [Cerulean Circle GmbH](https://ceruleancircle.com/)
+* [The marketing explainer 2020](https://youtu.be/0ijU9DLcCw0)
 
-Down the rabbit whole:
+### Developer Access 
+The the Reference Implementation is hosted on Atlassian.
+Its fully open source, but the developer account on the tooling is not for free by Atlassian.
+Join [this paied Meetup Group] to be granted full access to The Atlassian tool suite and the Web 4.x Reference Implementation.
+
+### Down the rabbit whole:
 1. 2019 [public announcement](https://ow2con19.sched.com/event/NztK/web-40-objects-in-the-browser-finally-here-now?iframe=no&w=100%25&sidebar=yes&bg=no) in Paris OW2 European largest and oldest Open Source Community
    * [Video of the event](https://youtu.be/udIrI5atMLY?si=0baxkxSNWeKWbNuO)
 1. 2001 Etoys
