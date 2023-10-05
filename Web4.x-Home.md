@@ -32,8 +32,10 @@ Please open the **links** in **new tab**...makes it easier for you. GitHub Wiki 
 
 ### Developer Access 
 The the Reference Implementation is hosted on Atlassian.
+
 Its fully open source, but the developer account on the tooling is not for free by Atlassian.
-Join [this paied Meetup Group] to be granted full access to The Atlassian tool suite and the Web 4.x Reference Implementation.
+
+Join [this payed Meetup Group]() to be granted full access to The Atlassian tool suite and the [Web 4.x](https://2cu.atlassian.net/wiki/spaces/CCU/pages/294846488/Web+4.0) [Reference Implementation](https://bitbucket.org/donges/eamd.ucp/src/master/).
 
 ### Down the rabbit whole:
 1. 2019 [public announcement](https://ow2con19.sched.com/event/NztK/web-40-objects-in-the-browser-finally-here-now?iframe=no&w=100%25&sidebar=yes&bg=no) in Paris OW2 European largest and oldest Open Source Community
