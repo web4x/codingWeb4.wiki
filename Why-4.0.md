@@ -84,5 +84,5 @@ Humanity lost the big picture and hopes it can create an AI that will help it to
 So rare people on the planet had the graceful gift to live at the exact right times and places to retain the overall big picture and even transform it into a finite science of IT and Economics. But obviously the adoption of THE LAST ARCHITECTURE into the educational inheritance has completely failed up to now. That’s where Web 4.0 comes in as a reference implementation of THE LAST ARCHITECTURE.
 
 # Web 4.0 is the consequent application of CMM 4 methods 
-to achieve a CMM 4 world wide web that enables sustainable resilient change to save the existence of humanity from their potential to extinct themselves.
+to achieve a [CMM](https://github.com/web4x/codingWeb4/wiki/Why-4.0#capability-maturity-model) [4](https://github.com/web4x/codingWeb4/wiki/Why-4.0#level-4-managed) world wide web that enables sustainable resilient change to save the existence of humanity from their potential to extinct themselves.
 
