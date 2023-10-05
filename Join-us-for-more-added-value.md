@@ -1,8 +1,8 @@
 Here are the various groups where you get access to all material:
 
-* [Web 4.0 Strategie der EU](https://www.meetup.com/de-DE/web4-eu/) free
-* [Web 4.x YouTube Channel](https://www.youtube.com/@Web4.x/about)  free videos
-* [ROIAL.org - ROI Alliance](https://www.roial.org/)                payed content
+* [Web 4.0 Strategie der EU - Meetup Group](https://www.meetup.com/de-DE/web4-eu/) free
+* [Web 4.x Education     - YouTube Channel](https://www.youtube.com/@Web4.x/about)  free videos
+* [ROIAL.org                - ROI Alliance](https://www.roial.org/)                payed content
 
 # Why is there payed content at all
 
