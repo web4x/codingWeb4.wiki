@@ -22,7 +22,6 @@ If you learn everything about the web you end up in Web 2.0 with some Web 3.0 le
       1. require module hell
    1. learn npm / nodejs
       1. the hell of node_modules 
-   1. learn git
 1. Web 3.0
    1. Semantic
    1. BlockChain
