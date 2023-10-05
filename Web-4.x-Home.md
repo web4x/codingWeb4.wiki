@@ -28,6 +28,7 @@ Please open the **links** in **new tab**...makes it easier for you. GitHub Wiki 
 ## Where did it start
 
 [Cerulean Circle GmbH](https://ceruleancircle.com/)
+
 Let’s conquer M2M supremacy 
 
 * [The marketing explainer 2020](https://youtu.be/0ijU9DLcCw0)
