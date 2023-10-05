@@ -1,5 +1,5 @@
 1. Web 1.0
-   1. Entry Web page
+   1. Entry Web page ([code](https://github.com/web4x/codingWeb4/tree/main/Web4university/Web1/static)) ([checkout](git@github.com:web4x/codingWeb4.git))
    1. CSS
 1. Web 2.0
    1. learn JavaScript
