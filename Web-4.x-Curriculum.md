@@ -1,4 +1,4 @@
-# Why this curriculum
+# Why this curriculum (State draft...WIP)
 Web 4.x is minimize to the max
 
 If you learn everything about the web you end up in Web 2.0 with some Web 3.0 legacy protocols used:
@@ -23,4 +23,6 @@ If you learn everything about the web you end up in Web 2.0 with some Web 3.0 le
       1. WebComponents
       1. UDP
    1. Namespaces
-      1. 
+      1. Why
+      1. How
+   1. [and all of this in a structured course](https://github.com/web4x/codingWeb4/wiki/Web4.x-Home#the-actual-paradigm-shifts)
