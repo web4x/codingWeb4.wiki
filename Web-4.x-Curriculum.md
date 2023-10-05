@@ -14,13 +14,16 @@ If you learn everything about the web you end up in Web 2.0 with some Web 3.0 le
       1. the  hell of global
 1. Web 2.0
    1. learn git and hub
-      * ups, you are already here
-      * de - central and all the lies
+      1. [Web 4.0 shell](https://github.com/Cerulean-Circle-GmbH/once.sh#oncesh)
+      1. ups, you are already here
+      1. de - central and all the lies
    1. learn JavaScript
       1. basics and DON’Ts
       1. classes
       1. require module hell
    1. learn npm / nodejs
+      1. the shell hell
+         1. [Web 4.0 shell](https://github.com/Cerulean-Circle-GmbH/once.sh#oncesh)
       1. the hell of node_modules 
 1. Web 3.0
    1. Semantic
