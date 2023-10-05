@@ -8,7 +8,7 @@ If you learn everything about the web you end up in Web 2.0 with some Web 3.0 le
 # Web 4.x is minimize to the max
 
 1. Web 1.0
-   1. Entry Web page ([code](https://github.com/web4x/codingWeb4/tree/main/Web4university/Web1/static)) (checkout | git clone git@github.com:web4x/codingWeb4.git)
+   1. Entry Web page ([code](https://github.com/web4x/codingWeb4/tree/main/Web4university/Web1/static)) (checkout | 'git clone git@github.com:web4x/codingWeb4.git' )
    1. CSS
 1. Web 2.0
    1. learn JavaScript
