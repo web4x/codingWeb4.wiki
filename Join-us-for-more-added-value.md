@@ -3,3 +3,14 @@ Here are the various groups where you get access to all material:
 * [Web 4.0 Strategie der EU](https://www.meetup.com/de-DE/web4-eu/) free
 * [Web 4.x YouTube Channel](https://www.youtube.com/@Web4.x/about)  free videos
 * [ROIAL.org - ROI Alliance](https://www.roial.org/)                payed content
+
+# Why is there payed content at all
+
+Web 4.x will be owned by - you and me - 
+
+We will not sell it to one party.
+
+* Thus, we have to monetize the value we provide
+  * We agree to do it for fair minimal prices
+  * We agree to service each other and value our time and assets - that's an economic system
+  * contributions als can be valuated through [WebFOUR.io Coins](https://webfour.io/#/) in short term
