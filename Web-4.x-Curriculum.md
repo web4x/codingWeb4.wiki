@@ -8,12 +8,21 @@ If you learn everything about the web you end up in Web 2.0 with some Web 3.0 le
 # Web 4.x is minimize to the max
 
 1. Web 1.0
-   1. Entry Web page ([code](https://github.com/web4x/codingWeb4/tree/main/Web4university/Web1/static)) (checkout | 'git clone git@github.com:web4x/codingWeb4.git' )
-   1. CSS
+   1. learn HTML - Entry Web page ([code](https://github.com/web4x/codingWeb4/tree/main/Web4university/Web1/static)) (checkout | 'git clone git@github.com:web4x/codingWeb4.git' )
+   1. learn CSS
+      1. the grace of global
+      1. the  hell of global
 1. Web 2.0
+   1. learn git and hub
+      * ups, you are already here
+      * de - central and all the lies
    1. learn JavaScript
       1. basics and DON’Ts
       1. classes
+      1. require module hell
+   1. learn npm / nodejs
+      1. the hell of node_modules 
+   1. learn git
 1. Web 3.0
    1. Semantic
    1. BlockChain
