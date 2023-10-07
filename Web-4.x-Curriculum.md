@@ -4,11 +4,13 @@ Web 4.x is minimize to the max
 If you learn everything about the web you end up in Web 2.0 with some Web 3.0 legacy protocols used:
 ![If we do Web 4.x as we did Web before](https://github.com/web4x/codingWeb4/blob/a5537cec2a13cfaeecdadad1b103c781dd6ab0f2/Web4university/Web1/static/img/DemocraticIphone.jpeg)
 
-### Access to elite knowledge
+## Access to elite knowledge
 We fast track you through what was _up to now_ only accessible as **elite knowledge**.
 ![Elite knowledge Track](https://github.com/web4x/codingWeb4/blob/7c50de97da05938c171324e14bd611c3f79da74c/Web4university/Web1/static/img/FilterBubbleEffect.jpg)
 ***
 # Web 4.x is minimize to the max
+
+Learn to recognise old paradigms and the discipline to stay in the Web 4.x paradigm.
 
 1. Web 1.0
    1. learn HTML - Entry Web page ([code](https://github.com/web4x/codingWeb4/tree/main/Web4university/Web1/static)) (checkout | 'git clone git@github.com:web4x/codingWeb4.git' )
