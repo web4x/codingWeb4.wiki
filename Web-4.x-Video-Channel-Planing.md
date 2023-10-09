@@ -17,6 +17,10 @@ Interview
 5. Marcel: _30 second answer_
 6. David: We already have so many technology, and so many courses about programming and software development. Why do you think the Web4.x University is necessary?
 7. Marcel:
+* _Fast track learning of the right skills_
+* _Not wasting time with unnecessary technologies, methods, etc._
+* _Educating people to create and own the Web4.0_
+* _Getting rid of the noise_
 8. David: What kind of content will be published?
 9. Marcel:
 10. David: 
