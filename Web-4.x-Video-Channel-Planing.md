@@ -14,7 +14,7 @@ Interview
 2. David: _Short introduction about myself - ending with handing it over to Marcel_
 3. Marcel: _Marcel is introducing himself_
 4. David: Marcel, can you briefly explain what Web4.0 is?
-5. Marcel: _30 second answer_
+5. Marcel: _60 second answer_
 6. David: We already have so many technology, and so many courses about programming and software development. Why do you think the Web4.x University is necessary?
 7. Marcel:
    * _Fast track learning of the right skills_
