@@ -12,7 +12,7 @@ Web Events and Products with the Web 4.x spirit that are not yet directly relate
 
 1. [SoLiD | Sir Timothy John Berners-Lee solution to privacy in the Web](https://www.inrupt.com/)
 1. [myData under myControl | fundamental Web 4.x private security](https://220.ag) - not yet implemented
-1. [DAL-Identity | Your Identity under Your Control ](https://dal.identity.com)
+1. [DAL-Identity | Your Identity under Your Control ](https://dal-identity.com)
 1. [WODA | Web 4.x IDE reference implementation](https://prod.wo-da.de)
 
 ## adjacent Projects
