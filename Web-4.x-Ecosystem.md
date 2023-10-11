@@ -22,4 +22,14 @@ Web Events and Products with the Web 4.x spirit that are not yet directly relate
 1. SBTaaS | Smart Building Transportation Services with ThyssenKrupp / OTIS
 1. SRMaaS | smart room management as a Service
 1. SCMMaaS | Smart Camara Management and Monitoring as a Service
+1. [Shifter Network | C2C (customer to customer) Network Marketing and Support platform](https://net.shift.eco/)
+
+## Prototypes
+
+1. [SFS-RE Fondmanagement | Real Estate Green Fonds](https://prod.wo-da.de/EAMD.ucp/Components/com/sfsre/ClickDummy/3.1.0/src/html/sfsre.html)
+   * Login as
+     1. user: license  pw: 123 to create Fonds and manage them with Web 4.x
+     1. user: investor pw: 123 to see fond dashboards them with Web 4.x
+
+     
 
