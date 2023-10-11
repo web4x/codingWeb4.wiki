@@ -10,6 +10,8 @@ Please open the **links** in **new tab**...makes it easier for you. GitHub Wiki 
 
 ## INTRODUCTION
 
+[Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/main/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
+
 Web 4.x is an applied approach to programming that turns all web information into web objects. By doing so, web information then becomes fully interoperable & totally secure at the infrastructure level.
 
 Web 4.x is designed for engineers/producers/makers, co-owned by engineers/producers/makers and redistributed by engineers/producers/makers.
@@ -145,7 +147,9 @@ This is a little longer story worth of its own page:
 
 # Simple Slides for Web 4.x
 
-[Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/d05818932a99b43d4dc3859902ebef86eb4ff242/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
+[Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/main/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
+
+[Download the slides](https://github.com/web4x/codingWeb4/blob/d05818932a99b43d4dc3859902ebef86eb4ff242/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
  
    
    
