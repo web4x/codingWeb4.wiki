@@ -142,6 +142,10 @@ This is a little longer story worth of its own page:
 1. Not reinventing the wheels but
    * maximal minimalisation of required concepts (like RISC)
    * radical CMM 4 [enforcement](https://github.com/web4x/codingWeb4/wiki/Why-4.0#web-40-is-the-consequent-application-of-cmm-4-methods)
+
+# Simple Slides for Web 4.x
+
+[Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/d05818932a99b43d4dc3859902ebef86eb4ff242/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
  
    
    
