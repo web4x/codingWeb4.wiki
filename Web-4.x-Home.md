@@ -8,6 +8,9 @@ Lets start with what the EU understands about is and why
 Please open the **links** in **new tab**...makes it easier for you. GitHub Wiki does not yet support this.
 * [EU strategy to lead on Web 4.0 and virtual worlds](https://ec.europa.eu/commission/presscorner/detail/en/ip_23_3718)
 
+## Action plan
+[Action plan](https://www.taylorwessing.com/en/insights-and-events/insights/2023/09/the-eus-strategy-to-lead-on-web-4) published by a law firm in the scene.
+
 ## INTRODUCTION
 
 [Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/main/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
@@ -25,9 +28,6 @@ Web 4.x was invented and built by Marcel Donges. The first Web 4.x web search an
 Leading up to full-scale Web 4.x implementation, web services architectures have been developed and delivered since the early 2000s. In this capacity, the Internet of Services preceded the Internet of Things, and versions were built for the likes of DHL, Deutsche Post, Fraunhofer, Project Perseus and many others.
 
 Web 4.x is currently being developed in new decentralized capacities around the world, as legacy Web 2.0 systems are being phased out, and Web 3.0 systems are in desperate need of object-oriented optimization.
-
-## Action plan
-[Action plan](https://www.taylorwessing.com/en/insights-and-events/insights/2023/09/the-eus-strategy-to-lead-on-web-4) published by a law firm in the scene.
 
 ## Example Videos
 
