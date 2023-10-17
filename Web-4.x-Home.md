@@ -19,7 +19,7 @@ Web 4.x is an applied approach to programming that turns all web information int
 
 Web 4.x is designed for engineers/producers/makers, co-owned by engineers/producers/makers and redistributed by engineers/producers/makers.
 
-In other words, it is a true peer-to-peer interoperating software and development environment which is driven by the precept of "My Data under My Control".
+In other words, it is a true peer-to-peer interoperating software and development environment which is driven by the precept of [myData™ under myControl™](https://hildok.bsz-bw.de/files/150/Researchpaper_myData_under_myControl.pdf).
 
 Web 4.x has already been implemented in regions around the world for companies, institutions and governments since 2019. Bringing object-orientation to the web was introduced at the Paris OW2 Conference at that time.
 
