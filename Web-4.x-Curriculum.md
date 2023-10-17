@@ -13,7 +13,7 @@ We fast track you through what was _up to now_ only accessible as **elite knowle
 Learn to recognise old paradigms and the discipline to stay in the Web 4.x paradigm.
 
 1. Web 1.0
-   1. learn HTML - Entry Web page ([code](https://github.com/web4x/codingWeb4/tree/main/Web4university/Web1/static)) (checkout | 'git clone git@github.com:web4x/codingWeb4.git' )
+   1. learn HTML - Entry [Web page](https://web4x.github.io/codingWeb4/Web1/static/) ([code](https://github.com/web4x/codingWeb4/tree/main/Web4university/Web1/static)) (checkout | 'git clone git@github.com:web4x/codingWeb4.git' )
    1. learn CSS
       1. the grace of global
       1. the  hell of global
