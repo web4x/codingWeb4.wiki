@@ -1,3 +1,7 @@
+# Deprecated to be deleted
+[Moved to internal-material](https://github.com/web4x/internal-material/blob/cefdbe39b65a9e4e213c387078686f49868f99f4/Web4/00.plan.video.content.md)
+***
+
 # Very First Video
 
 ## Content
