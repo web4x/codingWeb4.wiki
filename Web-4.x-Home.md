@@ -9,7 +9,7 @@ Please open the **links** in **new tab**...makes it easier for you. GitHub Wiki 
 * [EU strategy to lead on Web 4.0 and virtual worlds](https://ec.europa.eu/commission/presscorner/detail/en/ip_23_3718)
 
 ## EU Action plan
-[Action plan](https://www.taylorwessing.com/en/insights-and-events/insights/2023/09/the-eus-strategy-to-lead-on-web-4) published by a law firm in the scene.
+[Action plan](https://www.taylorwessing.com/en/insights-and-events/insights/2023/09/the-eus-strategy-to-lead-on-web-4){:target="blank" rel="noopener"} published by a law firm in the scene.
 
 ## INTRODUCTION
 
