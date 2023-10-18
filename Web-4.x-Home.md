@@ -6,7 +6,7 @@ Lets start with what the EU understands about is and why
 
 
 Please open the **links** in **new tab**...makes it easier for you. GitHub Wiki does not yet support this.
-* [EU strategy to lead on Web 4.0 and virtual worlds](https://ec.europa.eu/commission/presscorner/detail/en/ip_23_3718)
+* [EU strategy to lead on Web 4.0 and virtual worlds](https://ec.europa.eu/commission/presscorner/detail/en/ip_23_3718){:target="blank" rel="noopener"} 
 
 ## EU Action plan
 [Action plan](https://www.taylorwessing.com/en/insights-and-events/insights/2023/09/the-eus-strategy-to-lead-on-web-4){:target="blank" rel="noopener"} published by a law firm in the scene.
