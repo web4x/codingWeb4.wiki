@@ -15,19 +15,16 @@ Please open the **links** in **new tab**...makes it easier for you. GitHub Wiki 
 
 [Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/main/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
 
-Web 4.x is an applied approach to programming that turns all web information into web objects. By doing so, web information then becomes fully interoperable & totally secure at the infrastructure level.
+First and foremost Web 4.0 is a paradigm shift, like always when we assign a new major version number to something like e.g. previously Industry 4.0.
 
-Web 4.x is designed for engineers/producers/makers, co-owned by engineers/producers/makers and redistributed by engineers/producers/makers.
+    Web 4.0 is a paradigm shift in software development and especially in the softwaredeveopment for THE WEB.
+    THE WEB is the largest software environment that mankind created, yet still the fundamental models to create it are mainly 30 years old and older. 
 
-In other words, it is a true peer-to-peer interoperating software and development environment which is driven by the precept of [myData™ under myControl™](https://hildok.bsz-bw.de/files/150/Researchpaper_myData_under_myControl.pdf).
+    Arround 2010 we found **The Last Architecture** which makes IT an Business Architecture perfectly aligned. It helps to structure how we do software development in a way the Universe is structured intriniscally insted of oposing human architecture on it. 
 
-Web 4.x has already been implemented in regions around the world for companies, institutions and governments since 2019. Bringing object-orientation to the web was introduced at the Paris OW2 Conference at that time.
+    **Web 4.0** is the **reference mplementation** of **The Last Architecture** that enebles to build **Digital Twins** of **Things** from the real world to be represented in a **Simulation of a Service based Economy**.
 
-Web 4.x was invented and built by Marcel Donges. The first Web 4.x web search and cryptologic architecture was developed by Gunther Sonnenfeld. Marcel and Gunther have been friends and fellow project developers since 2012, and are currently working on several large Web 4.x infrastructure projects.
-
-Leading up to full-scale Web 4.x implementation, web services architectures have been developed and delivered since the early 2000s. In this capacity, the Internet of Services preceded the Internet of Things, and versions were built for the likes of DHL, Deutsche Post, Fraunhofer, Project Perseus and many others.
-
-Web 4.x is currently being developed in new decentralized capacities around the world, as legacy Web 2.0 systems are being phased out, and Web 3.0 systems are in desperate need of object-oriented optimization.
+    Already in 2007 [Kevin Kelly](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en) knew that we would have to restructure the architecture of THE WEB at some point in Time, yet he thought we would create a large  **Database of Things**, but what we really have to do ist to make **Things to server us** in our daily live! And we need to make the **Things** sustainable to our environment. Thus Web 4.0 is also the start of the **Sustainability Revolution** that follows the **Industrial & Digital Revolution** 
 
 ## Example Videos
 
