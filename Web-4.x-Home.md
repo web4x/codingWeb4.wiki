@@ -24,7 +24,7 @@ Around 2010 we found **The Last Architecture** which makes **IT an Business Arch
 
 **Web 4.0** is the **reference implementation** of **The Last Architecture** that enables to build **Digital Twins** of **Things** from the real world to be represented in a **Simulation of a Service based Economy**.
 
-Already in 2007 [Kevin Kelly](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en) knew that we would have to restructure the architecture of THE WEB at some point in Time, yet he thought we would create a large  **Database of Things**, but what we really have to do is to make **Things to server us** in our daily live! And we need to make the **Things** sustainable to our environment. Thus Web 4.0 is also the start of the **Sustainability Revolution** that follows the **Industrial & Digital Revolution** 
+Already in 2007 [Kevin Kelly](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en) knew that we would have to restructure the architecture of THE WEB at some point in time, yet he thought we would create a large  **Database of Things**, but what we really have to do is to make **Things to server us** in our daily live! And we need to make the **Things** sustainable to our environment. Thus Web 4.0 is also the start of the **Sustainability Revolution** that follows the **Industrial & Digital Revolution** 
 
 ## Example Videos
 
