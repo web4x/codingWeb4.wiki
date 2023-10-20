@@ -17,6 +17,13 @@ Learn to recognise old paradigms and the discipline to stay in the Web 4.x parad
    1. learn CSS
       1. the grace of global
       1. the  hell of global
+         1. DRY - CSS Compiler
+            1. LESS - der im Browser
+         1. Component Bases CSS
+            1. BEM - Disciplin
+            1. WeBeans
+            1. WebComponents
+               1. Shadow DOM 
 1. Web 2.0
    1. learn git and hub
       1. [Web 4.0 shell](https://github.com/Cerulean-Circle-GmbH/once.sh#oncesh)
