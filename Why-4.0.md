@@ -61,7 +61,7 @@ This level is something that you are not targeting voluntarily. It’s all about
  
 The Pareto effect applies here: 80% of a desirable result can be achieved with 20% of effort. So 80% of additional effort is needed (factor 5) to improve by (only) 20% to 100% target. And if not being forced by regulation it’s not a decision you would take. CMM level 5 is Pareto-inefficient!
 But what can be learned during the research of „for example winning Formula 1 Car races constantly“ can also produce results which keep you ahead of the competition in the other levels.
-The key learning of CMM is that each increase of CMM level requires you to change the paradigm. You do the same capability (WHAT) but you change the  HOW you do it to outperform the competition. By changing the HOW to a different level, you execute a paradigm shift, a system change, a game change, a disruptive innovation which are all exchable terms.
+The key learning of CMM is that each increase of CMM level requires you to change the paradigm. You do the same capability (WHAT) but you change the  HOW you do it to outperform the competition. By changing the HOW to a different level, you execute a paradigm shift, a system change, a game change, a disruptive innovation which are all exchangeable terms.
 Effective Economics is deeply rooted in these fundamental principles that are completely underdeveloped in current curricula. They stem from system and design thinking which is seen mainly as a different discipline or capability.
 
 ## To summarize what we just learned:
