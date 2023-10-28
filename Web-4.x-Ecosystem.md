@@ -33,7 +33,7 @@ Web Events and Products with the Web 4.x spirit that are not yet directly relate
      1. user: license  pw: 123 to create Fonds and manage them with Web 4.x
      1. user: investor pw: 123 to see fond dashboards them with Web 4.x
 
-## known independent project
+## known but yet independent project
 
 https://www.lcx.com/introduction-to-web-4-0/
 
