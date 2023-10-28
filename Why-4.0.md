@@ -88,3 +88,10 @@ So rare people on the planet had the graceful gift to live at the exact right ti
 # Web 4.0 is the consequent application of CMM 4 methods 
 to achieve a [CMM](https://github.com/web4x/codingWeb4/wiki/Why-4.0#capability-maturity-model) [4](https://github.com/web4x/codingWeb4/wiki/Why-4.0#level-4-managed) world wide web that enables sustainable resilient change to save the existence of humanity from their potential to extinct themselves.
 
+# Why never 5.0
+The CMM model suggests that there will be no Industry 5.0 or Web 5.0. Once a capability reaches level 4, it is managed. This means that the focus is on maintaining and improving the existing system, rather than on developing a new one.
+In the case of industry, this means that we will continue to see incremental improvements in manufacturing processes and technologies. However, we are unlikely to see a fundamental shift in the way that goods are produced.
+In the case of the web, this means that we will continue to see new features and applications developed. However, the underlying architecture of the web will remain largely unchanged.
+This is not to say that there will be no innovation in industry or the web. However, it is likely that innovation will be focused on improving existing systems and processes, rather than developing entirely new ones.
+
+
