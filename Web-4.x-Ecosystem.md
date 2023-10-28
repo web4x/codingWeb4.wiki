@@ -38,7 +38,7 @@ Web Events and Products with the Web 4.x spirit that are not yet directly relate
 https://www.lcx.com/introduction-to-web-4-0/
 
 https://www.lcx.com/introduction-to-web-5-0/
-- comments here: See Why never 5.0
+- comments here: See [Why never 5.0](https://github.com/web4x/codingWeb4/wiki/Why-4.0#why-never-50)
   - Control over identity: see dal-identity.com
   - Data ownership: see web 4.x myData(TM) under myControl™
 
