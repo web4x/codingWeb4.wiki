@@ -4,7 +4,10 @@
 * [Web 4.x Education     - YouTube Channel](https://www.youtube.com/@Web4.x/about)  free videos
 * [ROIAL.org                - ROI Alliance](https://www.roial.org/)                payed content
 
-# Here is the official Web 4.x Software Development Partners Meetup
+# More Free Content
+* [](https://www.meetup.com/de-DE/IoT-Innovation-Lab/)
+
+# Here is the official Web 4.x payed groups
 * [Web 4.x Software Development Partners](https://www.meetup.com/de-DE/web-4-x-software-development-partners/)
   * This group is payed: 500 €/a
   * Partner Contract link will follow soon.
