@@ -5,7 +5,9 @@
 * [ROIAL.org                - ROI Alliance](https://www.roial.org/)                payed content
 
 # More Free Content
-* [](https://www.meetup.com/de-DE/IoT-Innovation-Lab/)
+* [IoT-Innovation-Lab](https://www.meetup.com/de-DE/IoT-Innovation-Lab/)
+  * M2M supremacy
+  * Berlin / Munich
 
 # Here is the official Web 4.x payed groups
 * [Web 4.x Software Development Partners](https://www.meetup.com/de-DE/web-4-x-software-development-partners/)
