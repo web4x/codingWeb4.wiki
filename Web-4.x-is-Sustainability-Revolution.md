@@ -1,6 +1,6 @@
-![Cerulean Circle Sustainability Revolution](https://github.com/web4x/codingWeb4/blob/390bbb4c9f2a48ae1283380cbbda47c2e41488c5/Web4university/Web1/static/img/Sustainability%20Revolution.CC.gif)
+![Cerulean Circle Sustainability Revolution](https://github.com/web4x/codingWeb4/blob/main/docs/Web4university/Web1/static/img/Sustainability%20Revolution.CC.gif)
 
-![Sustainability Revolution Overview](https://github.com/web4x/codingWeb4/blob/805b6c5b1bbb85f785731b2c6f44785745374bee/Web4university/Web1/static/img/Sustainability%20Revolution.limited.gif)
+![Sustainability Revolution Overview](https://github.com/web4x/codingWeb4/blob/main/docs/Web4university/Web1/static/img/Sustainability%20Revolution.limited.gif)
 
 # [Join us for more added value](https://github.com/web4x/codingWeb4/wiki/Join-us-for-more-added-value)
 Above content will be free if you register on [ROIAL.org](https://www.roial.org/?wvideo=9g79np4ums#two-step).

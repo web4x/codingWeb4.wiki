@@ -13,7 +13,7 @@ Please open the **links** in **new tab**...makes it easier for you. GitHub Wiki 
 
 ## INTRODUCTION
 
-[Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/d09827f8ae95e91e54aa2b2033c2d8ac1eb2151d/docs/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
+[Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/main/docs/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
 
 First and foremost Web 4.0 is a paradigm shift, like always when we assign a new major version number to something like e.g. previously Industry 4.0.
 
@@ -148,7 +148,7 @@ This is a little longer story worth of its own page:
 
 [Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/main/docs/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
 
-[Download the slides](https://github.com/web4x/codingWeb4/blob/d05818932a99b43d4dc3859902ebef86eb4ff242/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
+[Download the slides](https://github.com/web4x/codingWeb4/blob/main/docs/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
  
    
    
