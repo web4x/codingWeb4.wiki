@@ -1,6 +1,6 @@
 # INTRODUCTION
 
-## [Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/main/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
+## [Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/main/docs/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
 
 Web 4.x is an applied approach to programming that turns all web information into web objects. By doing so, web information then becomes fully interoperable & totally secure at the infrastructure level.
 

@@ -146,7 +146,7 @@ This is a little longer story worth of its own page:
 
 # Simple Slides for Web 4.x
 
-[Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/main/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
+[Explain it to me in simple slides](https://github.com/web4x/codingWeb4/blob/main/docs/Web4/slides/WEB%204.x%20Presentation.pdf)
 
 [Download the slides](https://github.com/web4x/codingWeb4/blob/d05818932a99b43d4dc3859902ebef86eb4ff242/Web4university/Web4/slides/WEB%204.x%20Presentation.pdf)
  
