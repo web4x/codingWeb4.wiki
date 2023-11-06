@@ -25,6 +25,7 @@ Web Events and Products with the Web 4.x spirit that are not yet directly relate
 1. SRMaaS | smart room management as a Service
 1. SCMMaaS | Smart Camara Management and Monitoring as a Service
 1. [Shifter Network | C2C (customer to customer) Network Marketing and Support platform](https://net.shift.eco/)
+1. [Web4HolyLand Gelicail | Holy Land Metaverse Platform](https://docs.gelicail.com/)
 
 ## Prototypes
 
@@ -41,6 +42,16 @@ https://www.lcx.com/introduction-to-web-5-0/
 - comments here: See [Why never 5.0](https://github.com/web4x/codingWeb4/wiki/Why-4.0#why-never-50)
   - Control over identity: see dal-identity.com
   - Data ownership: see web 4.x myData(TM) under myControl™
+- https://www.startuplions.org/
+
+### Christian ecosystem
+
+- https://www.commissioned.global/
+- https://oneof500-game.com/en/
+- https://onehope.net/
+- https://indigitous.org/topic/hackathons/
+- https://youcat.org/
+
 
 
 
