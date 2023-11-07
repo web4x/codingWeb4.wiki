@@ -18,6 +18,7 @@
 | **MVC**                      | 5 | | manual | bindings | MV-Controller | reactive | particles & waves |
 | **Actions**                  | 5 | | manual | bindings | Action class | declarative | auto-discover |
 | **Remoting**                 | 5 | | Sockets | sync/assync Protocol | GIOP Methods | Failover | IOR:stack |
+| **Object Adapter**           | 5 | | manual | basic | portable | router | runtime generative |
 | **Persistence**              | 5 | | manual | API | PersistenceManager | pluggable | auto-discover |
 | **Events**                   | 5 | | manual | local | Event class | Notifications | reliable Messaging |
 | **Concurrence**              | 5 | | single | threads | thread pools | thread pools | auto-discover |
@@ -43,6 +44,7 @@
 | **MVC**                      | 3 | Managed Properties | manual | bindings | MV-Controller | reactive | particles & waves |
 | **Actions**                  | 5 | Thinglish.createActionIndex(this) | manual | bindings | Action class | declarative | auto-discover |
 | **Remoting**                 | 5 | ior stack auto discovery | Sockets | sync/assync Protocol | GIOP Methods | Failover | IOR:stack |
+| **Object Adapter**           | 4 | Router UcpComponent | manual | basic | portable | router | runtime generative |
 | **Persistence**              | 5 | ior format auto discovery | manual | API | PersistenceManager | pluggable | auto-discover |
 | **Events**                   | 3 | proprietary minimal ref impl | manual | local | Event class | Notifications | reliable Messaging |
 | **Concurrence**              | 5 | ONCE kernel runtime discovery | single | threads | thread pools | thread pools | auto-discover |
@@ -67,6 +69,7 @@
 | **MVC**                      | 4 | Redux? | manual | bindings | MV-Controller | reactive | particles & waves |
 | **Actions**                  | 2 | ? | manual | bindings | Action class | declarative | auto-discover |
 | **Remoting**                 | 5 | none | Sockets | sync/assync Protocol | GIOP Methods | Failover | IOR:stack |
+| **Object Adapter**           | - | n/a | manual | basic | portable | router | runtime generative |
 | **Persistence**              | 2 | base API | manual | API | PersistenceManager | pluggable | auto-discover |
 | **Events**                   | 2 | ? | manual | local | Event class | Notifications | reliable Messaging |
 | **Concurrence**              | 1 | | single | threads | thread pools | thread pools | auto-discover |
