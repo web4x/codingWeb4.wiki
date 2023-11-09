@@ -24,6 +24,8 @@ Around 2010 we found **[The Last Architecture](http://donges.it/tla-visually-exp
 
 **Web 4.0** is the **reference implementation** of **[The Last Architecture](http://donges.it/tla-visually-explained/)** that enables to build **Digital Twins** of **Things** from the real world to be represented in a **Simulation of a Service based Economy**.
 
+**Web 4.0** makes THE WEB for the first time **object oriented** and **service oriented** NATIVELY. This enables us to blend the Digital Twins of the virtual worlds (2D and 3D) into the real world. **Borderless** across vendors, technologies, data centres and other silos. Seamless via drag & drop. Just as natural as using **just your hand** in the real world.
+
 Already in 2007 [Kevin Kelly](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en) knew that we would have to restructure the architecture of THE WEB at some point in time, yet he thought we would create a large  **Database of Things**, but what we really have to do is to make **Things to server us** in our daily live! And we need to make the **Things** sustainable to our environment. 
 
 Thus Web 4.0 is also the start of the **[Sustainability Revolution](https://github.com/web4x/codingWeb4/wiki/Web-4.x-is-Sustainability-Revolution)** that follows the **Industrial & Digital Revolution** 
