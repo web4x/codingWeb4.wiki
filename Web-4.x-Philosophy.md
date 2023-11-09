@@ -21,4 +21,4 @@ death by downhill entropy.
 
 Two gather 2 discover the answer 4 life, the universe and every-thing else: 42
 
-Now let’s start to change ourselves and each other to fulfill the uphill assignment which we were originally made for.
+Now let’s start to change ourselves and each other to fulfill the [uphill assignment](https://github.com/web4x/codingWeb4/wiki/Web-4.x-is-Sustainability-Revolution) which we were originally made for.
