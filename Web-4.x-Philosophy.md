@@ -1,8 +1,8 @@
 Creation is an uphill battle from chaos to order
 
-Where there is order, we find a thriving garden of life, self sustaining and prospering in diverse exchange of highly specialized forms of converted energy.
+Where there is order, we find a thriving garden of **life**, self sustaining and prospering in diverse exchange of highly specialized forms of [converted energy](https://soundcurrency.tech/).
 
-While **downhill** we find the sea of fire - the magma of earth's core - and the abyss of vast, empty, darkness into seemingly endless, mostly dead space.
+While **downhill** we find the sea of fire - the magma of earth's core - and the abyss of vast, empty, darkness into seemingly endless, mostly **dead** space.
 
 It gives you answers to questions, that you could not ask before, 
 because you did not know that you could have asked about them.
