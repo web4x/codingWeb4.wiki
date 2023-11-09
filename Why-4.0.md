@@ -29,11 +29,13 @@ This brings us to the fundamental CAPABILITY MATURITY MODEL that defines 5 matur
 
 Any Capability (WHAT) can be done in multiple different ways (HOW) but therefore results in very different characteristics that form a level of maturity.
 
-Level 1: Chaotic
-Level 2: Repeatable
-Level 3: Defined
-Level 4: Managed
-Level 5: Optimized
+| Level  | Maturity |
+|---|---|
+| Level 1: | Chaotic  |
+| Level 2: | Repeatable |
+| Level 3: | Defined |
+| Level 4: | Managed |
+| Level 5: | Optimized |
 
 
 Definitions and characteristics: 
