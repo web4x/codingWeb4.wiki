@@ -97,3 +97,5 @@ In the case of the web, this means that we will continue to see new features and
 This is not to say that there will be no innovation in industry or the web. However, it is likely that innovation will be focused on improving existing systems and processes, rather than developing entirely new ones.
 
 Here is a different [noisy non-historical perspective](https://medium.com/@shruti.qualitycontentwriter/web5-what-is-it-evolution-of-web-advantages-and-disadvantages-applications-80637e0bbda4): https://webfour.io/#/ to https://webfour.io/#/webfive
+
+Do not get me wrong, I totally like their idea to buy back power over the Web...
