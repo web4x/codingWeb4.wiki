@@ -24,6 +24,7 @@ Web Events and Products with the Web 4.x spirit that are not yet directly relate
    - https://www.linkedin.com/pulse/zwischen-wandel-und-wachstum-deutschlands-weg-eine-neue-wagenbach-or5tf/?trackingId=BioWHtX8SpSW%2Ff6ia2n3kA%3D%3D
 1. [Heliogenesis.io](https://youtube.com/playlist?list=PLi0_F3akUkEFEEJk4KOk73UsbocpyuUQP&si=-IIQHj7SZ11eoGJT)
    - https://heliogenesis.io/
+   - https://thomas.cr/
 
 ## adjacent Projects
 
