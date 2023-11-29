@@ -4,9 +4,11 @@ Web Events and Products with the Web 4.x spirit that are not yet directly relate
 
 ## Events
 
+* [The WebConf 2024](https://www2024.thewebconf.org/) 13.-17. May 2024, Singapore
+
+### past events
 * [ICANN-Meeting 2023](https://meetings.icann.org/en/icann78) 21.-26. Oktober 2023, Hamburg - Germany
 * [WebSummit 2023](https://websummit.com/) 13.-16. Nov 2023, Lisbon
-* [The WebConf 2024](https://www2024.thewebconf.org/) 13.-17. May 2024, Singapore
 
 ## Technologies
 
