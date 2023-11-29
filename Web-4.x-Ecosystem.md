@@ -17,6 +17,14 @@ Web Events and Products with the Web 4.x spirit that are not yet directly relate
 1. [DAL-Identity | Your Identity under Your Control ](https://dal-identity.com)
 1. [WODA | Web 4.x IDE reference implementation](https://prod.wo-da.de)
 
+## Economic Sustainability Revolution
+
+1. [Sound Currency | inflation-free currency](https://soundcurrency.tech/)
+1. [Anima Mundi](https://www.linkedin.com/newsletters/anima-mundi-7084530575247560706/)
+   - https://www.linkedin.com/pulse/zwischen-wandel-und-wachstum-deutschlands-weg-eine-neue-wagenbach-or5tf/?trackingId=BioWHtX8SpSW%2Ff6ia2n3kA%3D%3D
+1. [Heliogenesis.io](https://youtube.com/playlist?list=PLi0_F3akUkEFEEJk4KOk73UsbocpyuUQP&si=-IIQHj7SZ11eoGJT)
+   - https://heliogenesis.io/
+
 ## adjacent Projects
 
 1. [iFaps | internet Fire alarming and protection services](https://github.com/web4x/ifaps/wiki/Home-iFaps)
