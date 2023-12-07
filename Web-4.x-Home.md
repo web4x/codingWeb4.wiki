@@ -49,8 +49,8 @@ and move them in
 
 It feels as natural in **all worlds** as in the **real world**.
 
-Instead of **"copying"** a Contact, Document or Shop Product, you **share** it via drag & drop and co-work on the **same thing**.
-The **same thing** is always a WebObject, a Digital Twin owned by **one identified** real-life **person** shared with whomever he wants to share it for collaboration. And the **one person** can always **withdraw consent for sharing** and take its own thing back under his own control.
+Instead of **"copying"** a Contact, Document or Shop Product, you **share** it via [drag & drop](https://youtu.be/KYgQiYFxyF8) and co-work on the **same thing**.
+The **same thing** is always a WebObject, a Digital Twin owned by **one identified** real-life **[person](https://www.dal-identity.com/)** shared with whomever he wants to share it for collaboration. And the **one person** can always **withdraw consent for sharing** and take its own thing back under his own control.
 
 There will be no longer fake people and fake accounts and fake information. Just owned real world things moved around in borderless digital worlds.
 
