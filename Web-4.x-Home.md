@@ -39,7 +39,7 @@ You can grab them
 - with your hand
 - your finger
 - your mouse
-- your VR-Controller) 
+- your VR-Controller
 
 and move them in 
 - between **different Web Sites** on different Web Domains, 
