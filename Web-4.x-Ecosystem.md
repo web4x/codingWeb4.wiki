@@ -37,6 +37,7 @@ Web Events and Products with the Web 4.x spirit that are not yet directly relate
 1. SCMMaaS | Smart Camara Management and Monitoring as a Service
 1. [Shifter Network | C2C (customer to customer) Network Marketing and Support platform](https://net.shift.eco/)
 1. [Web4HolyLand Gelicail | Holy Land Metaverse Platform](https://docs.gelicail.com/)
+1. [Web4Hospitality | Running Hotel Chains as a Service]()
 
 ## Prototypes
 
