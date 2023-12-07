@@ -30,6 +30,31 @@ Already in 2007 [Kevin Kelly](https://www.ted.com/talks/kevin_kelly_the_next_5_0
 
 Thus Web 4.0 is also the start of the **[Sustainability Revolution](https://github.com/web4x/codingWeb4/wiki/Web-4.x-is-Sustainability-Revolution)** that follows the **Industrial & Digital Revolution** 
 
+## Elevators Statements about Web 4.x
+
+Web 4.x **bridges** the current **separated worlds** of THE WEB, THE Metaverse, and "Real World Things". 
+As THE Web becomes object oriented naively, WebObjects become Digital Twins of "Real World Things".
+Like "Real World Things" you can grab them and drag and drop them around and use them in different contexts.
+You can grab them 
+- with your hand
+- your finger
+- your mouse
+- your VR-Controller) 
+
+and move them in 
+- between **different Web Sites** on different Web Domains, 
+- between **different devices** like Desktop, iPad, Phone and VR/AR Glasses
+- between **different operating system technologies** like Mac OS, android, iOS, Windows, Linux, Unix, ...
+- between **different vendors** like Apple, Google, Samsung, Facebok/Meta, Amazon, Microsoft 
+
+It feels as natural in **all worlds** as in the **real world**.
+
+Instead of **"copying"** a Contact, Document or Shop Product, you **share** it via drag & drop and co-work on the **same thing**.
+The **same thing** is always a WebObject, a Digital Twin owned by **one identified** real-life **person** shared with whomever he wants to share it for collaboration. And the **one person** can always **withdraw consent for sharing** and take its own thing back under his own control.
+
+There will be no longer fake people and fake accounts and fake information. Just owned real world things moved around in borderless digital worlds.
+
+
 ## Example Videos
 
 * [Here](https://test.wo-da.de/EAMD.ucp/NEOM/delivery/update/Neom%20updated%20video%20-%20final%20cut.hd.mp4) is what the EU is talking about from our most recent project.
