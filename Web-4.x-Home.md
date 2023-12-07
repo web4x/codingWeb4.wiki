@@ -30,7 +30,7 @@ Already in 2007 [Kevin Kelly](https://www.ted.com/talks/kevin_kelly_the_next_5_0
 
 Thus Web 4.0 is also the start of the **[Sustainability Revolution](https://github.com/web4x/codingWeb4/wiki/Web-4.x-is-Sustainability-Revolution)** that follows the **Industrial & Digital Revolution** 
 
-## Elevators Statements about Web 4.x
+## Elevator Statements about Web 4.x
 
 Web 4.x **bridges** the current **separated worlds** of THE WEB, THE Metaverse, and "Real World Things". 
 As THE Web becomes object oriented naively, WebObjects become Digital Twins of "Real World Things".
