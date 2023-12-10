@@ -1,6 +1,6 @@
 # What is it:
 
-Lets start with what the EU understands about is and why 
+Lets start with what the EU understands about it and why 
   * it wants to „not only catch up in digitalisation“ 
   * but „take back the lead“ in it:
 
