@@ -33,7 +33,7 @@ Thus Web 4.0 is also the start of the **[Sustainability Revolution](https://gith
 ## Elevator Statements about Web 4.x
 
 Web 4.x **bridges** the current **separated worlds** of THE WEB, [THE Metaverse](https://ecoverse.com/space/davos24), and "Real World Things". 
-As THE Web becomes object oriented naively, WebObjects become Digital Twins of "Real World Things".
+As THE Web becomes object oriented naively, [WebObjects become Digital Twins](https://github.com/web4x/codingWeb4/blob/982a1d662f6445c02f41f4755c459a71679f1b83/docs/Web4university/Web4/slides/DAL_Smart_Security_FINAL.pdf) of "[Real World Things](https://test.wo-da.de/EAMD.ucp/Components/com/DAL/EAM/layer5/VTE/2.4.2/src/assets/videos/DAL-Mining.mp4)".
 Like "Real World Things" you can grab them and drag and drop them around and use them in different contexts.
 You can grab them 
 - with your hand
