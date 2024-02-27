@@ -136,6 +136,7 @@ This is a little longer story worth of its own page:
 1. Dezentral Ownership
    * Who owns the Internet?
    * Who owns the Web 1.0 ... 2.0 ... [3.0](https://webfour.io/#/) ... WE REALIZED THAT THE WEB 3.0 IS UNFORTUNATELY A CENTRALIZED ENTITY WITH A DIFFERENT LABEL.
+     - Since this official Web4x site gained attention the page https://webfour.io/#/ has been taken offline voluntarily. What a pitty. The discovery of Jack Dorsey and Elon Musk was spot on...but seemingly either no one cared or had the balls to do it right.
    * [You are the Web](https://www.ted.com/talks/kevin_kelly_the_next_5_000_days_of_the_web?language=en)
 1. [Object orientation](https://dev.wo-da.de/RAW/videos/UCP/UCP.mp4) vs [Functional world view](https://www.youtube.com/watch?v=TkwXa7Cvfr8) (1969 first time ever, 2019 in the Web)
    * Visual Component Development (and non-visiual similar to smallTalk, Delphi, JavaBeans)
