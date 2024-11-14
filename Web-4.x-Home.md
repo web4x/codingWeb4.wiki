@@ -1,11 +1,11 @@
-# What is it:
+# What is Web4?
 
-Lets start with what the EU understands about it and why 
+Let's start with what the EU understands about it and why 
   * it wants to „not only catch up in digitalisation“ 
   * but „take back the lead“ in it:
 
 
-Please open the **links** in **new tab**...makes it easier for you. GitHub Wiki does not yet support this.
+For your convenience, it is recommended to open the **links** in a **new tab**. GitHub Wiki does not yet support this feature...
 * [EU strategy to lead on Web 4.0 and virtual worlds](https://ec.europa.eu/commission/presscorner/detail/en/ip_23_3718)
 
 ## EU Action plan
