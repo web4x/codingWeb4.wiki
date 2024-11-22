@@ -20,7 +20,7 @@ These links provide context on the European Union's vision for Web 4.0 as a tech
 
 ## **Introduction**
 
-Web4x aligns **software development** with the intrinsic structure of the universe, following the principles of **The Last Architecture (TLA)** and achieves a perfect alignment of Business and IT architecture. It introduces:
+Web4x aligns **software development** with the intrinsic structure of the universe, following the principles of **The Last Architecture** and achieves a perfect alignment of Business and IT architecture. It introduces:
 - **Digital Twins**: Representations of real-world objects in a **service-based digital economy simulation**.
 - **Natively Object-Oriented and Service-Oriented Web**: Enables seamless integration across platforms, devices, and technologies.
 
