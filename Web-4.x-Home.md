@@ -104,7 +104,4 @@ Imagine a world where a young innovator in a small town can use your components 
 
 **Join us, and together, let’s unleash the web’s true potential.**
 
---
-
-
 
