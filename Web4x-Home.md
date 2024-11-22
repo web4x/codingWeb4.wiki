@@ -38,7 +38,7 @@ By transforming the web into a **peer-to-peer service-oriented ecosystem**, Web4
 - Web4x turns the web into an operating system running on a **local mini-kernel in the browser**, enabling peer-to-peer interactions without third-party involvement.
 
 ### **2. Modularity and Interoperability**
-- **Syntonic Components**: Web4x’s modular building blocks are designed for adaptability, reusability and interconnectivity.
+- **Components**: Web4x’s modular building blocks are designed for adaptability, reusability and interconnectivity.
 - Developers can assemble components like Lego blocks to create applications with seamless integration across:
   - Platforms, devices, and vendors.
   - Different operating systems like macOS, Windows, Linux, iOS, and Android.
@@ -102,6 +102,6 @@ As a developer, you are the architect of this future. **Web4x** offers you:
 
 Imagine a world where a young innovator in a small town can use your components to launch a business, connect with collaborators, and succeed in ways that were previously unimaginable. This is the power of **Web4x**, and this is the world Metatrom is building.
 
-**Join us, and together, let’s unleash the web’s true potential.**
+**Join us, and together, let’s unleash the web’s full potential.**
 
 
