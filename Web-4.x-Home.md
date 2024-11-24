@@ -85,7 +85,7 @@ Metatrom is not just building technology—it is shaping the foundation for a ne
   
 - **Abundance for All** becomes the norm: By transforming software components into the smallest economic units, Web4x creates a thriving ecosystem where every contribution—big or small—fuels growth, innovation, and opportunity. Developers, creators, and users alike generate value in a system that rewards collaboration and ingenuity.
 
-- **Win-Win-Win** replaces zero-sum games: Every interaction in Web4x fosters mutual benefit. Businesses scale faster, creators gain visibility, and users get smarter, seamless experiences—all while contributing to a more equitable and sustainable web.
+- **Win-Win-Win** replaces zero-sum games: Every interaction in Web4x fosters mutual benefit. Businesses scale faster, creators gain visibility, and users get smarter, seamless experiences—all while contributing to a more equitable and sustainable world.
 
 - **Creativity knows no limits**: Web4x’s modular design empowers developers to build groundbreaking solutions without starting from scratch. Anyone, anywhere, can turn an idea into reality—prototyping, testing, and deploying with unprecedented ease.
 
